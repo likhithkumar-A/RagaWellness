@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build files
+build/
+dist/
+coverage/
+
+# Environment variables
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+
+# Private application data
+data/users.json
+data/users.backup.json
+data/reset_tokens.json
+data/reset_tokens.backup.json
+data/sessions/
+
+# Temporary files
+*.tmp
+*.temp

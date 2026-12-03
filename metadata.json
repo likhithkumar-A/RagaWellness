@@ -1,0 +1,8 @@
+{
+  "name": "RagaWellness",
+  "description": "Music for Mind, Body \u0026 Soul. A personalized music-wellness platform recommending Indian classical Ragas based on emotional state.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
